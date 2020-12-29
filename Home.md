@@ -1,6 +1,6 @@
 ![main_img](https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/3zNv/image/D05lHX7Ujq1aOCn6u3yKIMDHyZA.jpg)
 # 1. 개요
-(가칭)<러브랜드>는 테마파크를 배경으로 한 2D 카드 선택형 로그라이크-라이트 게임이며, 8명의 개발진이 Unity로 개발중에 있다.    
+(가칭)<러브월드>는 테마파크를 배경으로 한 2D 카드 선택형 로그라이크-라이트 게임이며, 8명의 개발진이 Unity로 개발중에 있다.    
 목표 출시일은 2021년 2월 28일이다.
 
     
