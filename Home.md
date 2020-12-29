@@ -1,1 +1,1 @@
-Welcome to the jinhyukgame wiki!
+#Welcome to the jinhyukgame wiki!
