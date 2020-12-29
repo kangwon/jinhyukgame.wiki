@@ -7,27 +7,30 @@
 # 2. 등장인물
 ## 2.1. 캐릭터 및 몬스터
 ### 2.1.1. 주인공(플레이어블) 캐릭터
-#### 2.1.1.1. 러비(토끼♂) Lovy
-#### 2.1.1.2. 러블리(토끼♀) Lovely 
+* #### 2.1.1.1. 러비(토끼♂) Lovy
+* #### 2.1.1.2. 러블리(토끼♀) Lovely 
 ### 2.1.2. 보스 캐릭터
-#### 2.1.2.1. 세계수 카오마이(Kaomai the World Tree) (World 1)
-#### 2.1.2.2. 기사단장 홀리나이트(Horly knight) (World 2)
-#### 2.1.2.3. 우두머리 하이에나(~~Boss Hyena~~) (World 3)
-#### 2.1.2.4. 스웨거 스눕B(SnoopB) (world 4)
-#### 2.1.2.5. 우레폭풍(Ure Poppung) (World 5_1)
-#### 2.1.2.6. 닥터 딥 오션(Dr. Deep Ocean) (World 5_2)
-#### 2.1.2.7. 도플갱어(Doppelgänger) (World 6)
-#### 2.1.2.8. 호랑이 훈장님(Master Tiger) (World 7_1)
-#### 2.1.2.9. 주피터 퀸(Jupiter Queen) (World 7_2)
-#### 2.1.2.10. 블러디(Bloody) (World 8)
-#### 2.1.2.11. 드랙 라이언(Drag Ryan) (World X_Phase1)
-#### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2)
+* #### 2.1.2.1. 세계수 카오마이(Kaomai the World Tree) (World 1)
+* #### 2.1.2.2. 기사단장 홀리나이트(Horly knight) (World 2)
+* #### 2.1.2.3. 우두머리 하이에나(~~Boss Hyena~~) (World 3)
+* #### 2.1.2.4. 스웨거 스눕B(SnoopB) (world 4)
+* #### 2.1.2.5. 우레폭풍(Ure Poppung) (World 5_1)
+* #### 2.1.2.6. 닥터 딥 오션(Dr. Deep Ocean) (World 5_2)
+* #### 2.1.2.7. 도플갱어(Doppelgänger) (World 6)
+* #### 2.1.2.8. 호랑이 훈장님(Master Tiger) (World 7_1)
+* #### 2.1.2.9. 주피터 퀸(Jupiter Queen) (World 7_2)
+* #### 2.1.2.10. 블러디(Bloody) (World 8)
+* #### 2.1.2.11. 드랙 라이언(Drag Ryan) (World X_Phase1)
+* #### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2)
 ### 2.1.3. NPC
-#### 2.1.3.1. 기관사 기네샤(Driver Guinnesha) (World 1 → World 2)
-#### 2.1.3.2. 베어 베어마스크(Bare Bearmask) (상점 NPC)
-#### 2.1.3.3. 카발라의 아이들(Qabbalah's Kids) (회복 NPC)
-#### 2.1.3.4. 울란 씨볼로(Ulaan Cibolo) (강화 NPC)
+* 기관사 기네샤(Driver Guinnesha) (World 1 → World 2)
+* 베어 베어마스크(Bare Bearmask) (상점 NPC)
+* 카발라의 아이들(Qabbalah's Kids) (회복 NPC)
+* 울란 씨볼로(Ulaan Cibolo) (강화 NPC)
 ### 2.1.4. 몬스터
+* ex) 슬라임
+* 멧돼지
+* 손건희
 
     
 # 3. 시스템
