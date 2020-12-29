@@ -22,6 +22,10 @@
 #### 2.1.2.11. 드랙 라이언(Drag Ryan) (World X_Phase1)
 #### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2)
 ### 2.1.3. NPC
+#### 2.1.3.1. 기관사 기네샤(Driver Guinnesha) (World 1 → World 2)
+#### 2.1.3.2. 베어 베어마스크(Bare Bearmask) (상점 NPC)
+#### 2.1.3.3. 카발라의 아이들(Qabbalah's Kids) (회복 NPC)
+#### 2.1.3.4. 울란 씨볼로(Ulaan Cibolo) (강화 NPC)
 ### 2.1.4. 몬스터
 
 ## 2.2. 월드
