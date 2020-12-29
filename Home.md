@@ -12,7 +12,7 @@
 ### 2.1.2. 보스 캐릭터
 #### 2.1.2.1. 세계수 카오마이(Kaomai the World Tree) (World 1)
 #### 2.1.2.2. 기사단장 홀리나이트(Horly knight) (World 2)
-#### 2.1.2.3. 우두머리 하이에나(Boss Hyena) (World 3)
+#### 2.1.2.3. 우두머리 하이에나(~~Boss Hyena~~) (World 3)
 #### 2.1.2.4. 스웨거 스눕B(SnoopB) (world 4)
 #### 2.1.2.5. 우레폭풍(Ure Poppung) (World 5_1)
 #### 2.1.2.6. 닥터 딥 오션(Dr. Deep Ocean) (World 5_2)
