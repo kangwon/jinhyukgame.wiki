@@ -47,7 +47,7 @@
 ![main_B7_2](https://media.discordapp.net/attachments/784415092140933142/793874309218172998/unknown.png)   
 * #### 2.1.2.9. 주피터 퀸(Jupiter Queen) (World 7_2) 로봇♀(?)   
 알수 없는 공간(우주+미래)에 떨어진 주인공들은 마침내 거대한 로봇과 조우하게 된다. 이성을 잃고 눈에서 위력적인 레이저를 뿜어대는 그녀를 화나게한건 사실 러비와 러블리가 아닌 그의 남편 주피터킹... 그녀를 진정시키고 어서 파크로 돌아와 친구들을 구해주자.    
-![main_B8](https://i.pinimg.com/564x/31/2b/ac/312bac82b06e53f8158470511c052786.jpg) ![main_B88](https://i.pinimg.com/564x/94/ef/de/94efded897feeda49fe5fbc1ae0df4e6.jpg) ![main_B888](https://i.pinimg.com/564x/8f/1c/09/8f1c09a56e93d1bc84e0bcaba13ac28e.jpg)    
+![main_B8](https://i.pinimg.com/564x/31/2b/ac/312bac82b06e53f8158470511c052786.jpg) ![main_B88](https://i.pinimg.com/564x/94/ef/de/94efded897feeda49fe5fbc1ae0df4e6.jpg) ![main_B888](https://i.pinimg.com/564x/8f/1c/09/8f1c09a56e93d1bc84e0bcaba13ac28e.jpg) ![main_B8888](https://media.discordapp.net/attachments/784415092140933142/793895137788166144/46c6f2699a7e4bfada0e75e60f67c390.png)    
 * #### 2.1.2.10. 블러디울프(Bloodywulf) (World 8) 늑대♀
 뱀파이어와 늑대인간의 혼혈로 태어난 흡혈늑대. 보름달이 뜨면 그녀의 털은 은빛으로 찬란하게 빛난다. 고풍스런 분위기의 성에서 지내는 그녀의 첫인상은 차갑지만, 사실 일년 내내 할로윈날만 기다리고 있는 장난꾸러기이다. 피보단 토마토주스를 더 좋아하지만, 주인공들이 본 그녀의 모습은 조금 다른다. 오늘의 보름달이 조금 붉게 물든 것 처럼 보이는 것은 과연 착각일까?    
 ![main_B9](https://i.pinimg.com/564x/5d/b5/b6/5db5b60552d4191e5dabcf32513fe250.jpg) ![main_B99](https://i.pinimg.com/564x/7c/24/2b/7c242b31aeb83fd65f91b0841c222b3a.jpg) ![main_B999](https://i.pinimg.com/564x/9e/2f/83/9e2f83a99eebc40124ff13ceac871752.jpg) ![main_B9999](https://i.pinimg.com/564x/b0/51/af/b051afe00a29d4d3ec36f40f46081fa9.jpg)    
