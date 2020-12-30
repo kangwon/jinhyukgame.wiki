@@ -135,7 +135,7 @@
 >이진혁 [PM]    
 서강욱 [Directing/DEV]    
 윤정섭 [Directing/DEV]    
-이강원 [**C**_DEV]    
+이강원 [DEV]    
 손건희 [DEV]    
 이상연 [DEV]    
 최정이 [AD]    
