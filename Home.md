@@ -22,8 +22,8 @@
 하늘정원의 꽃과 나무, 요정들을 수호하는 세계수이다. 잠식된 후로 자신의 영향력을 행사하여 하늘정원에서 주인공을 막아선다.
 * #### 2.1.2.2. 홀리나이트(Horly knight) (World 2)
 <로맨틱 월드>를 지
-* #### 2.1.2.3. 김혜나(Kim Hyena) (World 3)
-* #### 2.1.2.4. 스웨거 스눕B(SnoopB) (world 4)
+* #### 2.1.2.3. 스피나(Spina Rosa) (World 3)
+* #### 2.1.2.4. 스눕B(SnoopB) (world 4)
 * #### 2.1.2.5. 우레폭풍(Ure Poppung) (World 5_1)
 * #### 2.1.2.6. 닥터 딥 오션(Dr. Deep Ocean) (World 5_2)
 * #### 2.1.2.7. 도플갱어(Doppelgänger) (World 6)
