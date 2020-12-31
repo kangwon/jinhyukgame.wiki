@@ -53,7 +53,7 @@
 ![main_B9](https://i.pinimg.com/564x/5d/b5/b6/5db5b60552d4191e5dabcf32513fe250.jpg) ![main_B99](https://i.pinimg.com/564x/7c/24/2b/7c242b31aeb83fd65f91b0841c222b3a.jpg) ![main_B999](https://i.pinimg.com/564x/9e/2f/83/9e2f83a99eebc40124ff13ceac871752.jpg) ![main_B9999](https://i.pinimg.com/564x/b0/51/af/b051afe00a29d4d3ec36f40f46081fa9.jpg)    
 * #### 2.1.2.11. 드랙 라이언(Drag Ryan) (World X_Phase1) 사자♀
 <로맨틱 월드>의 자랑인 나이트 퍼레이드의 피날레를 담당하고 있는 멋진 갈기의 사자 드랙 라이언! 그의 정체는 무대에 올라갈때 가짜 갈기털을 분장하는 암사자이다. 누구보다 화려하고 늠름한 모습으로 관중을 압도하던 그녀는 평소와 달리 무대위에서의 표정이 어두워 보인다.    
-![main_BX](https://i.pinimg.com/564x/b3/92/68/b39268538cc6ccc92f34c0f2a2447688.jpg) ![main_BXX](https://i.pinimg.com/564x/a6/e9/99/a6e9994a2671b55989524173760e85b4.jpg) ![main_BXXX](https://cdn.discordapp.com/attachments/784415092140933142/793903203166453800/unknown.png) 
+![main_BX](https://i.pinimg.com/564x/b3/92/68/b39268538cc6ccc92f34c0f2a2447688.jpg) ![main_BXX](https://i.pinimg.com/564x/a6/e9/99/a6e9994a2671b55989524173760e85b4.jpg) ![main_BXXX](https://cdn.discordapp.com/attachments/784415092140933142/793903203166453800/unknown.png) ![main_BXXXX](https://i.pinimg.com/564x/8c/2e/b5/8c2eb55b740b2377c5ac5f804ea191dd.jpg) ![main_BXXXXX](https://i.pinimg.com/564x/39/b4/2b/39b42b639440a556bbb525fa6028edab.jpg) 
 * #### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2) 쌍둥이 비둘기♀,♂
 광기로 물든 퍼레이드의 진짜 보스는 쌍둥이 비둘기 하트와 하츠였다. 평소에는 퍼레이드 시작을 맨 앞에서 알리는 명랑한 친구들이었지만, 모든 것을 밟고 올라가 가장 높은 곳에서 아래를 내려다보는 쌍둥이의 광기어린 눈은 주인공을 섬뜩하게 만들기 충분했다. 비둘기 쌍둥이를 제압하고 <로맨틱 월드>를 원래대로 되돌려놓자.
 ### 2.1.3. NPC
