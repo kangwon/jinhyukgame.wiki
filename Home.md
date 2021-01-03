@@ -56,7 +56,8 @@
 ![main_BX](https://i.pinimg.com/564x/b3/92/68/b39268538cc6ccc92f34c0f2a2447688.jpg) ![main_BXX](https://i.pinimg.com/564x/a6/e9/99/a6e9994a2671b55989524173760e85b4.jpg) ![main_BXXX](https://cdn.discordapp.com/attachments/784415092140933142/793903203166453800/unknown.png) ![main_BXXXX](https://i.pinimg.com/564x/8c/2e/b5/8c2eb55b740b2377c5ac5f804ea191dd.jpg) ![main_BXXXXX](https://i.pinimg.com/564x/39/b4/2b/39b42b639440a556bbb525fa6028edab.jpg) 
 * #### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2) 쌍둥이 비둘기♀,♂
 광기로 물든 퍼레이드의 진짜 보스는 쌍둥이 비둘기 하트와 하츠였다. 평소에는 퍼레이드 시작을 맨 앞에서 알리는 명랑한 친구들이었지만, 모든 것을 밟고 올라가 가장 높은 곳에서 아래를 내려다보는 쌍둥이의 광기어린 눈은 주인공을 섬뜩하게 만들기 충분했다. 비둘기 쌍둥이를 제압하고 <로맨틱 월드>를 원래대로 되돌려놓자.
-### 2.1.3. NPC
+### 2.1.3. NPC    
+![main_N1](https://cdn.discordapp.com/attachments/784415092140933142/795328373156216892/76ee9c3e5f197c06.jpg)
 * 기관사 기네샤(Driver Guinnesha) (World 1 → World 2) 바다코끼리♂    
 새하얀 피부와 대비되는 검정 선글라스가 포인트인 그는 파크 내부를 돌아다니는 바다코끼리 열차의 기관사이다. 러비와 러블리에게 어쩐지 이상해진 친구들의 소식을 전해주고, 이동을 도와준다. 어째선지 그는 멀쩡해보인다.
 * 베어 베어마스크(Bare Bearmask) (상점 NPC) 곰♂    
