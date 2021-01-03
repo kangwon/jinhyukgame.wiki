@@ -75,7 +75,9 @@
 * 손건희
 
     
-# 3. 시스템
+# 3. 시스템    
+게임 시스템 참고    
+https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80-%EA%B2%8C%EC%9E%84-%ED%94%8C%EB%A0%88%EC%9D%B4    
 ## 3.1. 월드와 스테이지
 ### 3.1.1. 월드
 * #### 3.1.1.0. 매표소 입구 (로비)
