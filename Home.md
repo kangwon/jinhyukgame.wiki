@@ -171,19 +171,20 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
 ![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794785545175302154/1609562017178.png)    
  * [W1] 세계수의 나뭇가지 - 추가 최대 체력 (10)%    
  * [W2] 기사단장의 징표 - 상점 할인가 (10)%    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794933941499854868/9f1b0cf758bf659f.png)    
+![main_a3](https://cdn.discordapp.com/attachments/784415092140933142/794933941499854868/9f1b0cf758bf659f.png)    
  * [W3] 가시박힌 너클 - 전투마다 첫 타격 확정 치명타    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794933937973493780/67fd1557933dec60.png)    
+![main_a4](https://cdn.discordapp.com/attachments/784415092140933142/794933937973493780/67fd1557933dec60.png)    
  * [W4] 앙크(부활의 인장) - 사망시 1회 부활    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794933944898027560/d8a1b9591e0de2fb.png)    
+![main_a5_1](https://cdn.discordapp.com/attachments/784415092140933142/794933944898027560/d8a1b9591e0de2fb.png)    
  * [W5_1] 미니어쳐 묠니르 - 연속 전투시 추가 데미지    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/795138644976861194/09db8d675a6a43e5.png)    
+![main_a5_2](https://cdn.discordapp.com/attachments/784415092140933142/795138644976861194/09db8d675a6a43e5.png)    
  * [W5_2] 하바리움 - 마을 할인가 (20)%    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794933940371849236/2c08518353b261d2.png)    
+![main_a6](https://cdn.discordapp.com/attachments/784415092140933142/794933940371849236/2c08518353b261d2.png)    
  * [W6] 깨진 거울조각 - 보스전 피격 데미지 (10)% 감소    
-![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/795137975519674388/7095a16d3d387a1a.png)    
+![main_a7_1](https://cdn.discordapp.com/attachments/784415092140933142/795137975519674388/7095a16d3d387a1a.png)    
  * [W7_1] 곰방대 - 전투 종료시 체력 ()% 회복
- * [W7_2] 주피터 주니어 - 타격시 (5)% 확률로 추가타격
+ * [W7_2] 주피터 주니어 - 타격시 (5)% 확률로 추가타격    
+![main_a8](https://cdn.discordapp.com/attachments/784415092140933142/795137972923793448/e878eb96e2a1af35.png)  
  * [W8] 흡혈 송곳니 - 타격시 입힌 데미지의 ()% 흡혈    
 #### 3.2.5.2. 랜덤 드랍 아티팩트
  * 키재기 막대 - 부정적인 이벤트 면역
