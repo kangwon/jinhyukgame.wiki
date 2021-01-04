@@ -1,5 +1,5 @@
-![main_img](https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/3zNv/image/D05lHX7Ujq1aOCn6u3yKIMDHyZA.jpg)
-
+![main_img](https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/3zNv/image/D05lHX7Ujq1aOCn6u3yKIMDHyZA.jpg)    
+https://discord.com/channels/784414718621777970/784415092140933142/795511087818342421
 # 1. 개요
 >### 낭만적인 동화속 세상으로 어서오세...요?    
 >#### 어둠에 잠식된 테마파크를 구하기 위해 귀염둥이 마스코트 러비와 러블리가 나섰다!    
