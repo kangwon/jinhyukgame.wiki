@@ -175,31 +175,37 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
  * [W3] 가시박힌 너클 - 전투마다 첫 타격 확정 치명타    
 ![main_a4](https://cdn.discordapp.com/attachments/784415092140933142/794933937973493780/67fd1557933dec60.png)    
  * [W4] 앙크(부활의 인장) - 사망시 1회 부활    
-![main_a5_1](https://cdn.discordapp.com/attachments/784415092140933142/794933944898027560/d8a1b9591e0de2fb.png)    
+![main_a5_1](https://cdn.discordapp.com/attachments/784414718621777975/798087624489173012/2.png)    
  * [W5_1] 미니어쳐 묠니르 - 연속 전투시 추가 데미지    
-![main_a5_2](https://cdn.discordapp.com/attachments/784415092140933142/795138644976861194/09db8d675a6a43e5.png)    
+![main_a5_2](https://cdn.discordapp.com/attachments/784414718621777975/798087724954812426/2.png)    
  * [W5_2] 하바리움 - 마을 할인가 (20)%    
-![main_a6](https://cdn.discordapp.com/attachments/784415092140933142/794933940371849236/2c08518353b261d2.png)    
+![main_a6](https://cdn.discordapp.com/attachments/784414718621777975/798087787320311878/2.png)    
  * [W6] 깨진 거울조각 - 보스전 피격 데미지 (10)% 감소    
-![main_a7_1](https://cdn.discordapp.com/attachments/784415092140933142/795137975519674388/7095a16d3d387a1a.png)    
+![main_a7_1](https://cdn.discordapp.com/attachments/784414718621777975/798087829808480326/3.png)    
  * [W7_1] 곰방대 - 전투 종료시 체력 ()% 회복
  * [W7_2] 주피터 주니어 - 타격시 (5)% 확률로 추가타격    
-![main_a8](https://cdn.discordapp.com/attachments/784415092140933142/795137972923793448/e878eb96e2a1af35.png)  
+![main_a8](https://discord.com/channels/784414718621777970/784414718621777975/798086680414257182)    
  * [W8] 흡혈 송곳니 - 타격시 입힌 데미지의 ()% 흡혈    
 #### 3.2.5.2. 랜덤 드랍 아티팩트
- * 키재기 막대 - 부정적인 이벤트 면역
- * 스티커 문신 - 추가 DMG ()%
+ * 키재기 막대 - 부정적인 이벤트 면역    
+![main_na2](https://cdn.discordapp.com/attachments/784414718621777975/798088132422795284/2.png)    
+ * 문신 팔토시 - 추가 DMG ()%    
+![main_na3](https://cdn.discordapp.com/attachments/784414718621777975/798088198735659018/a52b58a0fdf9154e.png)    
  * 두루마리 휴지 - 추가 방어력 ()%
- * 알 없는 안경 - 추가 스피드 ()%
- * 망가진 가로등 - 세 번째 타격 마다 추가 고정 데미지
+ * 알 없는 안경 - 추가 스피드 ()%    
+![main_na5](https://cdn.discordapp.com/attachments/784414718621777975/798086506462838875/a4a88cf8ad9f0140.png)    
+ * 망가진 가로등 - 세 번째 타격 마다 추가 고정 데미지    
+![main_na6](https://cdn.discordapp.com/attachments/784414718621777975/798086503350665216/85ab5a796c37ee90.png)    
  * 폭죽 점화장치 - 추가 고정 상대 체력 퍼센트 데미지(보스는 별도 공식 적용)
  * 분장용 도구 세트 - 첫 피격 데미지 면역
- * 보조배터리 - 충전식 (잡은 몬스터*n 만큼 추가 데미지) (like 나서스 q스킬) (최대스택제한있음)
+ * 보조배터리 - 충전식 (잡은 몬스터*n 만큼 추가 데미지) (like 나서스 q스킬) (최대스택제한있음)    
+![main_na9](https://cdn.discordapp.com/attachments/784414718621777975/798086509881983016/bf35b6ca9b9890cd.png)    
  * 아주 뜨거운 손난로 - 피해 받을 때마다 받은 피해의 ()% 반사 데미지 (like 가시갑옷)
  * 분실물 명품 지갑 - 연속 전투시 추가 재화
  * 가이드맵 - 보스전 타격 데미지 증가
  * 잃어버린 손목시계 - 전투 시작 시 무조건 선제공격
- * VR 헤드기어 - 상태이상 면역
+ * VR 헤드기어 - 상태이상 면역    
+![main_na14](https://cdn.discordapp.com/attachments/784414718621777975/798086683664973884/aa38cac7375c3224.png)    
  * 파라오 가면 - 전투시마다 피1로 1회 버티기 (기합의 끈)
  * 미아 방지 팔찌 - ~버프 지속시간 증가~ 수정필요
  * 트럼프 JOKER - 스테이지 카드 선택 리셋 (충전식, 한번 사용하면 5 스테이지 지나야 사용 가능)
