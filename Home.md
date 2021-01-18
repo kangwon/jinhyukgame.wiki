@@ -33,41 +33,104 @@
 <로맨틱 월드>의 마스코트이다. 장난치기를 좋아해 맨날 사고를 일으키고 다녀, 항상 옆에 있는 러블리에게 잔소리를 듣는다. 테마파크 식구들에게 천덕꾸러기 취급을 받지만, 불의를 보면 참지 못하는 정의로운 면모 보여주기도 한다. 하트모양 꼬리를 가지고 있다.  
 * #### 2.1.1.2. 러블리(Lovely) 토끼♂    
 러비와 <함께 로맨틱 월드>의 마스코트를 맡고 있으며, 러비가 일으킨 사고들을 수습하느라 항상 바쁘다. 하루종일 러비에게 잔소리를 쏟아내지만, 항상 같이다니며 사이좋은 모습을 보여준다. 조금 소심하지만 그래도 본인이 해야 할 일은 똑부러지게 도맡아 하는 책임감 있는 모습을 보인다. 하트모양 귀를 가지고 있다.  
-### 2.1.2. 보스 캐릭터
+### 2.1.2. 보스 캐릭터    
+<details>
+<summary>릴리 이미지</summary>
+<div markdown="1">
+    
 ![main_B1](https://ww.namu.la/s/d123d2ca6e349e53a1c70032809fd82179a75246e0b69ebfa551d9300eff246dbdcb9e14af6f3eb37195b04e93eca46e29d887762419925f2b52838b3a1440d35c260757550733e7fbc1b9fa4d07b70be5747b3119d19f0ff8e2c070f021fa2d4e4819c2dae63b114d259e164b63e1d5)    
+
+</div>
+</details>    
+
 * #### 2.1.2.1. 릴리 (Lilly) (World 1) 사슴♀    
 하늘정원의 꽃과 나무, 요정들을 수호하는 사슴(드루이드)이다. 하늘정원의 수호자가 된지 얼마 안되어 아직은 미숙하고 덜렁대는 모습을 보인다. 그녀의 뿔에서 자라나는 꽃은 당연히 새하얀 백합이지만 잠식된 이후로는 검은색으로 물들어 버렸다. 파크의 입구인 하늘정원부터 주인공들을 막아서는 그녀를 반드시 넘어가야 한다.    
+
+---
+<details>
+<summary> 홀리나이트 참고이미지</summary>
+<div markdown="1">
+    
 ![main_B2](https://i.pinimg.com/564x/33/10/74/33107491c44f4b3324ffb6ed197e45f0.jpg)![main_B2_2](https://i.pinimg.com/564x/c9/da/89/c9da89f58187f3fdc6218db8b0ac5fba.jpg)    
+
+</div>
+</details>    
+
+
 * #### 2.1.2.2. 홀리나이트(Horly knight) (World 2) 얼룩말♂
 <로맨틱 월드>를 지키는 수호기사단의 단장인 얼룩말. 유일한 얼룩말이라 차별을 당해왔지만, 끝내 기사단장에 오른 근성가이이다. 어둠에 잠식된 그는 기사단의 본진인 회전목마에서 끊임없이 부하 기사들을 내보내 러비와 러블리를 방해한다.    
+
+---
+<details>
+<summary> 스피나 참고이미지</summary>
+<div markdown="1">
+    
 ![main_B3](https://i.pinimg.com/originals/af/92/c1/af92c129989cce942ac1d617fa7b5f90.jpg) ![main_B33](https://i.pinimg.com/564x/10/c1/30/10c130652f9ece89ed207845222854bb.jpg) ![main_B333](https://i.pinimg.com/564x/dc/01/d6/dc01d6c81d4c16e4def3efe658a246f9.jpg) ![main_B3333](https://i.pinimg.com/564x/b6/c4/d2/b6c4d23d5d10a3f262d6e13921f0bf4f.jpg)    
+
+</div>
+</details>    
+
+
 * #### 2.1.2.3. 스피나(Spina Rosa) (World 3) 하이에나♀
 이름은 이탈리아어로 '가시장미'라는 뜻. 사파리의 정점에 오른 자로, 갱단의 두목이다. 항상 징이 박힌 검은 가죽 상의를 입고 다닌다. 얼굴(또는 다른 신체)에 흉터가 있다. 이 흉터를 자랑스러워 하는듯.    
+
+---
+<details>
+<summary> 스눕B 참고이미지</summary>
+<div markdown="1">
+    
 ![main_B4](https://i.pinimg.com/564x/67/bb/f6/67bbf6c7d6f6ccaa0e7e7f604b3df3ad.jpg) ![main_B44](https://i.pinimg.com/564x/1c/a9/ae/1ca9ae4a9ed1623bf6cbbcd80f5cf356.jpg) ![main_B444](https://i.pinimg.com/564x/57/91/f4/5791f49fc61b47b20fdc4b3201c5d68e.jpg) ![main_B4444](https://i.pinimg.com/564x/ed/6f/fd/ed6ffd59e60f8b04c0cdc1a20efdfd6e.jpg) ![main_B44444](https://i.pinimg.com/564x/bb/09/33/bb0933ae286b40fbb276daa045d38d8a.jpg)     
+
+</div>
+</details>    
+
+
 * #### 2.1.2.4. 스눕B(SnoopB) (world 4) 비글♂
 자칼이 아닌 비글의 머리를 한 아누비스. 깊은 정글 속 고대신전의 수문장이지만 힙합을 좋아한다. 목에 찬 굵음 황금사슬은 그의 자존심 그 자체. 들고다니는 지팡이의 끝엔 깨알같이 마이크가 그려져 있다. 평소 유쾌한 성격으로 모두의 분위기 메이커였지만, 어둠에 잠식된 이후로는 그런 모습을 찾아보기 힘들다.    
+
+---
+<details>
+<summary> 우레폭풍 참고이미지</summary>
+<div markdown="1">
+    
 ![main_B5_1](https://w.namu.la/s/e7600b1a00ee9fe255514d0c3b315fee880290ddb9c1193d28b7b973ae1d338610905c8e0683d1390116f7d88adfd7d002a91fa478f64f0830b3360ccd8c16571d3e2f890c2d64bb8010bbb499cdd0e7b33b7c8c312c5ad539a8fe275da0cab6a7eae951829a92e3e46fd8319c22ce1d)   ![main_B5_11](https://cdn.discordapp.com/attachments/784415092140933142/795318441317761024/UY1wiOGdVlutUIZaJKLs_o2biMRLmzBvwNcFJ8cM_-MkYMetm1qsoRCUIhPDcW2hRl-8o2OFyaGM6szoek0wpLsvmaIxMKst2Lhf.png)    ![main_B5_111](https://cdn.discordapp.com/attachments/784415092140933142/795318383822110740/4RXedjSoeYXlloJ95BMedCdSrbKzsNa_LMXF6m15p4_-kfradGpvGfo_xheb8g7kwgx4Ij3ROBCuvAZFtsrujZTT4MrDDvUg1T9E.png)    ![main_B5_1111](https://cdn.discordapp.com/attachments/784415092140933142/795318164002439178/65787465726e616c2f6c6f7374736167612d696d6167652e63646e2e6c6f7374736167612e636f6d2f7468756d5f63686172.png)    ![main_B5_11111](https://cdn.discordapp.com/attachments/784415092140933142/795318074760495104/i13602215374.png)   ![main_B5_111111](https://cdn.discordapp.com/attachments/784415092140933142/795317884167127071/unknown.png)   
+
+</div>
+</details>    
+
 * #### 2.1.2.5. 우레폭풍(Ure Poppung) (World 5_1) 다람쥐♂  
 슈퍼히어로(like토르) 다람쥐. 극지 동물들로 구성된 바이킹들 중 최고의 전사로, 번개같이 전장을 누비는 선봉장이다. 극지(월드5_1)를 지키던 용맹한 전사는 이제 러비와 러블리가 넘어야 할 거대산 산으로 변해버렸다.    
+
+---
 ![main_B5_2](https://cdn.discordapp.com/attachments/784415092140933142/795320375457873920/BaCsaBB5furpe8Lzdb45WG071NfcBpgJY-Iujo5sGSGqVyjGj_WQOR9tOchvV4HktQbTNn_4QNLzUCb9D7lWBVumaVxEW4PioFKr.png) ![main_B5_22](https://i.pinimg.com/564x/88/c2/aa/88c2aac0d88664f021196120ea6297f3.jpg) ![main_B5_222](https://images.gettyimageskorea.com/t500/64/002/ls1300664-002.jpg)    ![main_B5_2222](https://cdn.discordapp.com/attachments/784415092140933142/795323230747361350/2d4bdad3a5575828.jpg)            
 * #### 2.1.2.6. 닥터 딥 오션(Dr. Deep Ocean) (World 5_2) 달팽이♂
 아쿠아리움의 친구들의 곁에는 항상 인자한 달팽이 할아버지가 함께하고 있다. 등껍질 대신 거대한 약초가 담긴 하바리움을 지고 다니는 그는 백의를 휘날리며 아쿠아리움의 안전을 살핀다. 그런데 그의 눈이 조금 충혈되어 보이는건 기분탓일까?    
 
+---
 * #### 2.1.2.7. 도플갱어(Doppelgänger) (World 6) 주인공의 클론(Dark한 버전, 러비와 러블리의 성격이 반대로)
 거울미로의 끝에서 주인공들을 기다리고 있던건 다름아닌 자신들이었다! 자기 자신과의 싸움에서 이겨야 거울미로를 빠져나갈 수 있을 것 같다.    
 
+---
 ![main_B7_1](https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory2&fname=http%3A%2F%2Fcfile10.uf.tistory.com%2Fimage%2F1329E60D4BE3C96A9D3F22)    
 * #### 2.1.2.8. 호랑이 훈장님(Master Tiger) (World 7_1) 백호♂
 깊은 산속 조그만 마을의 서당에는 무서운 호랑이 할아버지가 아이들을 가르시고 계신다. 무시무시하게 엄한 훈장님의 최애템은 곰방대. 하지만 건강을 위해선 곰방대를 없애드려야겠는걸? 첫인상은 무섭지만 그래도 학생들을 항상 사랑하고 계시는 듯 하다.    
+
+---
 ![main_B7_2](https://media.discordapp.net/attachments/784415092140933142/793874309218172998/unknown.png)   
 * #### 2.1.2.9. 주피터 퀸(Jupiter Queen) (World 7_2) 로봇♀(?)   
 알수 없는 공간(우주+미래)에 떨어진 주인공들은 마침내 거대한 로봇과 조우하게 된다. 이성을 잃고 눈에서 위력적인 레이저를 뿜어대는 그녀를 화나게한건 사실 러비와 러블리가 아닌 그의 남편 주피터킹... 그녀를 진정시키고 어서 파크로 돌아와 친구들을 구해주자.    
+
+---
 ![main_B8](https://i.pinimg.com/564x/31/2b/ac/312bac82b06e53f8158470511c052786.jpg) ![main_B88](https://i.pinimg.com/564x/94/ef/de/94efded897feeda49fe5fbc1ae0df4e6.jpg) ![main_B888](https://i.pinimg.com/564x/8f/1c/09/8f1c09a56e93d1bc84e0bcaba13ac28e.jpg) ![main_B8888](https://media.discordapp.net/attachments/784415092140933142/793895137788166144/46c6f2699a7e4bfada0e75e60f67c390.png)    
 * #### 2.1.2.10. 블러디울프(Bloodywulf) (World 8) 늑대♀
 뱀파이어와 늑대인간의 혼혈로 태어난 흡혈늑대. 보름달이 뜨면 그녀의 털은 은빛으로 찬란하게 빛난다. 고풍스런 분위기의 성에서 지내는 그녀의 첫인상은 차갑지만, 사실 일년 내내 할로윈날만 기다리고 있는 장난꾸러기이다. 피보단 토마토주스를 더 좋아하지만, 주인공들이 본 그녀의 모습은 조금 다른다. 오늘의 보름달이 조금 붉게 물든 것 처럼 보이는 것은 과연 착각일까?    
+
+---
 ![main_B9](https://i.pinimg.com/564x/5d/b5/b6/5db5b60552d4191e5dabcf32513fe250.jpg) ![main_B99](https://i.pinimg.com/564x/7c/24/2b/7c242b31aeb83fd65f91b0841c222b3a.jpg) ![main_B999](https://i.pinimg.com/564x/9e/2f/83/9e2f83a99eebc40124ff13ceac871752.jpg) ![main_B9999](https://i.pinimg.com/564x/b0/51/af/b051afe00a29d4d3ec36f40f46081fa9.jpg)    
 * #### 2.1.2.11. 드랙 라이언(Drag Ryan) (World X_Phase1) 사자♀
 <로맨틱 월드>의 자랑인 나이트 퍼레이드의 피날레를 담당하고 있는 멋진 갈기의 사자 드랙 라이언! 그의 정체는 무대에 올라갈때 가짜 갈기털을 분장하는 암사자이다. 누구보다 화려하고 늠름한 모습으로 관중을 압도하던 그녀는 평소와 달리 무대위에서의 표정이 어두워 보인다.    
+
+---
 ![main_BX](https://i.pinimg.com/564x/b3/92/68/b39268538cc6ccc92f34c0f2a2447688.jpg) ![main_BXX](https://i.pinimg.com/564x/a6/e9/99/a6e9994a2671b55989524173760e85b4.jpg) ![main_BXXX](https://cdn.discordapp.com/attachments/784415092140933142/793903203166453800/unknown.png) ![main_BXXXX](https://i.pinimg.com/564x/8c/2e/b5/8c2eb55b740b2377c5ac5f804ea191dd.jpg) ![main_BXXXXX](https://i.pinimg.com/564x/39/b4/2b/39b42b639440a556bbb525fa6028edab.jpg) 
 * #### 2.1.2.12. 하트&하츠(Heart&Heartz) (World X_Phase2) 쌍둥이 비둘기♀,♂
 광기로 물든 퍼레이드의 진짜 보스는 쌍둥이 비둘기 하트와 하츠였다. 평소에는 퍼레이드 시작을 맨 앞에서 알리는 명랑한 친구들이었지만, 모든 것을 밟고 올라가 가장 높은 곳에서 아래를 내려다보는 쌍둥이의 광기어린 눈은 주인공을 섬뜩하게 만들기 충분했다. 비둘기 쌍둥이를 제압하고 <로맨틱 월드>를 원래대로 되돌려놓자.
