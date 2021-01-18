@@ -1,4 +1,18 @@
 ![main_img](https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/3zNv/image/D05lHX7Ujq1aOCn6u3yKIMDHyZA.jpg)    
+> <img src="url" alt="이미지 편집시 참고할 것" width="whatever" height="whatever">     
+
+<details>
+<summary>접기/펼치기 버튼 예시</summary>
+<div markdown="1">
+
+|제목|내용|
+|--|--|
+|1|1|
+|2|10|
+
+</div>
+</details>    
+
 
 # 1. 개요
 >### 낭만적인 동화속 세상으로 어서오세...요?    
@@ -12,7 +26,8 @@
     
 # 2. 등장인물
 ## 2.1. 캐릭터 및 몬스터
-### 2.1.1. 주인공(플레이어블) 캐릭터
+### 2.1.1. 주인공(플레이어블) 캐릭터    
+
 ![main_player1](https://cdn.discordapp.com/attachments/784415092140933142/795314989283409930/698d1a8e57cb183e.jpg)
 * #### 2.1.1.1. 러비(Lovy) 토끼♀   
 <로맨틱 월드>의 마스코트이다. 장난치기를 좋아해 맨날 사고를 일으키고 다녀, 항상 옆에 있는 러블리에게 잔소리를 듣는다. 테마파크 식구들에게 천덕꾸러기 취급을 받지만, 불의를 보면 참지 못하는 정의로운 면모 보여주기도 한다. 하트모양 꼬리를 가지고 있다.  
