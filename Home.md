@@ -189,7 +189,7 @@
 
 ---
 <details>
-<summary> ㅇㅇ 참고이미지</summary>
+<summary> 하트&하츠 참고이미지</summary>
 <div markdown="1">
     
 ![main_BX](https://i.pinimg.com/564x/b3/92/68/b39268538cc6ccc92f34c0f2a2447688.jpg) ![main_BXX](https://i.pinimg.com/564x/a6/e9/99/a6e9994a2671b55989524173760e85b4.jpg) ![main_BXXX](https://cdn.discordapp.com/attachments/784415092140933142/793903203166453800/unknown.png) ![main_BXXXX](https://i.pinimg.com/564x/8c/2e/b5/8c2eb55b740b2377c5ac5f804ea191dd.jpg) ![main_BXXXXX](https://i.pinimg.com/564x/39/b4/2b/39b42b639440a556bbb525fa6028edab.jpg)     
@@ -204,21 +204,55 @@
 ---
 
 ### 2.1.3. NPC    
-![main_N1](https://cdn.discordapp.com/attachments/784415092140933142/795328373156216892/76ee9c3e5f197c06.jpg)
+<details>
+<summary> 기관사 기네샤 참고이미지</summary>
+<div markdown="1">
+    
+![main_N1](https://cdn.discordapp.com/attachments/784415092140933142/795328373156216892/76ee9c3e5f197c06.jpg)  
+
+</div>
+</details>    
+
 * 기관사 기네샤(Driver Guinnesha) (World 1 → World 2) 바다코끼리♂    
-새하얀 피부와 대비되는 검정 선글라스가 포인트인 그는 파크 내부를 돌아다니는 바다코끼리 열차의 기관사이다. 러비와 러블리에게 어쩐지 이상해진 친구들의 소식을 전해주고, 이동을 도와준다. 어째선지 그는 멀쩡해보인다.   
-![main_N2](https://cdn.discordapp.com/attachments/784415092140933142/795332977760403466/fd317f893b717bb4.jpg)
+새하얀 피부와 대비되는 검정 선글라스가 포인트인 그는 파크 내부를 돌아다니는 바다코끼리 열차의 기관사이다. 러비와 러블리에게 어쩐지 이상해진 친구들의 소식을 전해주고, 이동을 도와준다. 어째선지 그는 멀쩡해보인다.    
+<details>
+<summary> 베어 베어마스크 참고이미지</summary>
+<div markdown="1">
+    
+![main_N2](https://cdn.discordapp.com/attachments/784415092140933142/795332977760403466/fd317f893b717bb4.jpg)  
+
+</div>
+</details>    
+
+
 * 베어 베어마스크(Bare Bearmask) (상점 NPC) 곰♂    
 맛있는 음식도, 멋진 기념품도 파는 상점주인 불곰아저씨. 가게의 홍보를 위해 항상 곰 가면을 쓰고다닌다. 말수가 적지만 수완은 좋다는듯.   
-![main_N3](https://cdn.discordapp.com/attachments/784415092140933142/795336672090259496/79daa211b34443ea.jpg)
+<details>
+<summary> 나이팅다일 참고이미지</summary>
+<div markdown="1">
+    
+![main_N3](https://cdn.discordapp.com/attachments/784415092140933142/795336672090259496/79daa211b34443ea.jpg)  
+
+</div>
+</details>    
+
 * 나이팅다일(Nightingdile) (회복 NPC) 악어♀    
 이래 봬도 간호학교를 수석으로 졸업한 엘리트 간호사. 악어라서 어린 친구들이 자신을 무서워 하는게 가장 큰 걱정거리이다.     
+<details>
+<summary> 카발라의 아이들 참고이미지</summary>
+<div markdown="1">
+    
 ![main_N4](https://cdn.discordapp.com/attachments/784415092140933142/795340936359051264/90e2571d4aea1dce.jpg)  
+
+</div>
+</details>    
+
 * 카발라의 아이들(Qabbalah's Kids) (인챈트(강화) NPC) 고양이♀    
 대마법사 고양이인 카발라의 수석제자. 아직은 견습마녀라 인챈트마법 하나밖에 못배웠지만, 러비와 러블리에게는 큰 도움이 되는 친구. 꼬리가 2개이다.    
 
 * ~울란 씨볼로(Ulaan Cibolo) (강화 NPC) 들소♂~    
 ~게임센터를 담당하고 있는 건장한 들소. 멋진 붉은색 제복과 거대한 망치가 그와 항상 함께한다. 자신있는 게임은 역시 해머로 하는 힘겨루기.~
+---
 
 ### 2.1.4. 몬스터
 * ex) 슬라임
