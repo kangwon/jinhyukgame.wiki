@@ -418,4 +418,15 @@ DMG - 방어력 = 피해량
 최정이 [AD]    
 이가은 [UI]
 
+<details>
+<summary> 도움 </summary>
+<div markdown="1">
+    
+오지원 [Item]    
+한성재 [Sound]    
+
+</div>
+</details>      
+
+
 # 5. 기타
