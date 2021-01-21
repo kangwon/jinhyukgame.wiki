@@ -204,6 +204,7 @@
 ---
 
 ### 2.1.3. NPC    
+<img src="https://cdn.discordapp.com/attachments/795519167256199198/801647756883132416/adf8295f9a58644e.png" alt="Guinnesha" width="500" height="500">    
 <details>
 <summary> 기관사 기네샤 참고이미지</summary>
 <div markdown="1">
@@ -215,6 +216,7 @@
 
 * 기관사 기네샤(Driver Guinnesha) (World 1 → World 2) 바다코끼리♂    
 새하얀 피부와 대비되는 검정 선글라스가 포인트인 그는 파크 내부를 돌아다니는 바다코끼리 열차의 기관사이다. 러비와 러블리에게 어쩐지 이상해진 친구들의 소식을 전해주고, 이동을 도와준다. 어째선지 그는 멀쩡해보인다.    
+<img src="https://cdn.discordapp.com/attachments/795519167256199198/801647759080947722/7bdd53592b0f69e4.png" alt="Bearmask" width="500" height="500">    
 <details>
 <summary> 베어 베어마스크 참고이미지</summary>
 <div markdown="1">
@@ -227,6 +229,7 @@
 
 * 베어 베어마스크(Bare Bearmask) (상점 NPC) 곰♂    
 맛있는 음식도, 멋진 기념품도 파는 상점주인 불곰아저씨. 가게의 홍보를 위해 항상 곰 가면을 쓰고다닌다. 말수가 적지만 수완은 좋다는듯.   
+<img src="https://cdn.discordapp.com/attachments/795519167256199198/801647757966311434/2bbb8382774aa30b.png" alt="Nightingdile" width="500" height="500">    
 <details>
 <summary> 나이팅다일 참고이미지</summary>
 <div markdown="1">
@@ -237,7 +240,8 @@
 </details>    
 
 * 나이팅다일(Nightingdile) (회복 NPC) 악어♀    
-이래 봬도 간호학교를 수석으로 졸업한 엘리트 간호사. 악어라서 어린 친구들이 자신을 무서워 하는게 가장 큰 걱정거리이다.     
+이래 봬도 간호학교를 수석으로 졸업한 엘리트 간호사. 악어라서 어린 친구들이 자신을 무서워 하는게 가장 큰 걱정거리이다.   
+<img src="https://cdn.discordapp.com/attachments/795519167256199198/801647761468424193/f9f5faac6b42cf1c.png" alt="Qabbalah's Kids" width="500" height="500">      
 <details>
 <summary> 카발라의 아이들 참고이미지</summary>
 <div markdown="1">
