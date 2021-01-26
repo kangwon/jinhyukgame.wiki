@@ -351,7 +351,14 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
  * 운동화
 ### 3.2.5. 아티팩트
 아티팩트는 총 3개까지 선택하여 착용할 수 있다. 같은 아이템의 중복 착용은 불가능하다.    
-**기념품**으로 이름 바꾸는건 어떤지?
+데이터 시트를 참고할 것 (https://docs.google.com/spreadsheets/d/1x5u1H4b8lBRSa815WrVkgHtUzTr-3MFJkthIlZOvJas/)    
+<details>
+<summary>접기/펼치기</summary>
+<div markdown="1">
+
+
+
+
 #### 3.2.5.1. 월드보스별 고정드랍 아티팩트
 ![main_a1](https://cdn.discordapp.com/attachments/784415092140933142/794785545175302154/1609562017178.png)    
  * [W1] 세계수의 나뭇가지 - 추가 최대 체력 (10)%    
@@ -399,7 +406,10 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
  * 춤추는 관짝 - 잃은 체력 대비 DMG 증가 (체력이 0% 일때 DMG 100% 증가)
  * 에너지 드링크 - 잃은 체력 대비 스피드 증가 (체력이 0% 일때 스피드 100% 증가)
  * 러블리 열쇠고리 인형 - 몬스터 조우 확률 n% 감소
- * 러비 얼굴 뱃지 - 몬스터 조우 확률 n% 증가
+ * 러비 얼굴 뱃지 - 몬스터 조우 확률 n% 증가    
+
+</div>
+</details>    
 
 ## 3.3. 장비 수식어와 등급
 ### 3.3.1. 장비 수식어 (테라리아 발췌)    
