@@ -1,4 +1,4 @@
-![main_img](https://t1.daumcdn.net/thumb/R720x0/?fname=http://t1.daumcdn.net/brunch/service/user/3zNv/image/D05lHX7Ujq1aOCn6u3yKIMDHyZA.jpg)    
+![main_img](https://cdn.discordapp.com/attachments/795519167256199198/801798976910786590/01.png)    
 > <img src="url" alt="이미지 편집시 참고할 것" width="whatever" height="whatever">     
 
 <details>
