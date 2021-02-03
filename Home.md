@@ -276,7 +276,7 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
 ## 3.1. 월드와 스테이지
 ### 3.1.1. 월드
 * #### 3.1.1.0. 매표소 입구 (로비)
-* #### 3.1.1.1. 월드1 - 하늘정원 (Sky Garden)
+* #### 3.1.1.1. 월드1 - 꽃의 정원 (Flower Garden)
 * #### 3.1.1.2. 월드2 - 회전목마 (Carousel)
 * #### 3.1.1.3. 월드3 - 사파리 (Safari)
 * #### 3.1.1.4. 월드4 - 정글속 고대사원 (Ancient Temple in Jungle)
@@ -423,7 +423,7 @@ https://github.com/kangwon/jinhyukgame/wiki/%EA%B0%95%EC%9A%B1%EC%9D%B4%EC%99%80
  * 약한 (Weak) - 20%의 확률로 부여됨
  * 평범한(Normal)  - 53%의 확률로 부여됨
  * 튼튼한(Strong) - 20%의 확률로 부여됨
- * 놀라운(Brilliant) - 2% 확률로 부여됨
+ * 놀라운(Amazing) - 2% 확률로 부여됨
 ### 3.3.2. 장비 등급    
 장비 등급은 월드 진행도에 따라 드랍 확률이 결정된다.    
 (드랍테이블 추가할 것 / 롤체 선받자 확률 참고)
